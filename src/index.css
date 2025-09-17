@@ -3,3 +3,9 @@
   margin: 0;
   box-sizing: border-box;
 }
+:root{
+  --modeColor : white;
+}
+body{
+  background-color: var(--modeColor);
+}

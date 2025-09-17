@@ -1,3 +1,6 @@
+:root{
+    --textColor : #333;
+}
 .navbar{
     border-bottom: 1px solid #eeeeee;
     padding-block: 10px;
@@ -21,6 +24,7 @@
     font-weight: bolder;
     margin-left: 5px;
     padding: 5px;
+    color: var(--textColor);
 }
 .navbar .text-content span::before{
     position: absolute;
@@ -55,8 +59,19 @@
 .navbar .btn input:focus{
     outline: none;
 }
-.icons-content svg{
+.navbar svg{
     margin: 5px;
+    cursor: pointer;
+    color: var(--textColor);
+}
+.dark{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.dark img{
+    width: 100%;
+    height: 100%;
     cursor: pointer;
 }
 @media(max-width:952px){
@@ -68,5 +83,9 @@
     }
     .navbar .btn{
         width: 150px;
+    }
+    .dark{
+    width: 20px;
+    height: 20px;
     }
 }

@@ -1,3 +1,6 @@
+:root{
+    --textColor : #333;
+}
 .post{
     border: 1px solid #7573733b;
 }
@@ -28,6 +31,7 @@
 }
 .post .post-container .text-content span{
     font-weight: bolder;
+    color: var(--textColor);
 }
 .post .image{
     width: 100%;
